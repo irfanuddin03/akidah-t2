@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akidah Tingkatan 2</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f8f9; }
+    header { background: #0b4f6c; color: white; padding: 20px; text-align: center; }
+    nav { background: #e1eff4; padding: 10px; display: flex; gap: 15px; justify-content: center; }
+    nav a { text-decoration: none; color: #0b4f6c; font-weight: bold; }
+    section { padding: 20px; max-width: 900px; margin: auto; }
+    h2 { color: #0b4f6c; }
+    .card { background: white; padding: 20px; margin: 15px 0; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    footer { text-align: center; background: #0b4f6c; color: white; padding: 15px; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Akidah Tingkatan 2</h1>
+    <p>Laman Pembelajaran Interaktif</p>
+  </header>
+
+  <nav>
+    <a href="#nota">Nota</a>
+    <a href="#video">Video</a>
+    <a href="#aktiviti">Aktiviti</a>
+    <a href="#kuiz">Kuiz</a>
+    <a href="#rujukan">Rujukan</a>
+  </nav>
+
+  <section id="nota">
+    <h2>Nota Pembelajaran</h2>
+    <div class="card">
+      <h3>1. Pengertian Akidah</h3>
+      <p>Masukkan definisi, contoh dan dalil di sini.</p>
+    </div>
+    <div class="card">
+      <h3>2. Rukun Iman</h3>
+      <ul>
+        <li>Iman kepada Allah</li>
+        <li>Iman kepada Malaikat</li>
+        <li>Iman kepada Kitab</li>
+        <li>Iman kepada Rasul</li>
+        <li>Iman kepada Hari Akhirat</li>
+        <li>Iman kepada Qada' dan Qadar</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="video">
+    <h2>Video Pembelajaran</h2>
+    <div class="card">
+      <p>Masukkan video YouTube menggunakan iframe:</p>
+      <iframe width="100%" height="315" src="" title="Video Akidah" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section id="aktiviti">
+    <h2>Aktiviti Menarik</h2>
+    <div class="card">
+      <h3>Aktiviti 1: Amalan Akidah Dalam Kehidupan</h3>
+      <p>Pelajar perlu mengambil gambar atau menulis contoh amalan akidah sebenar.</p>
+    </div>
+  </section>
+
+  <section id="kuiz">
+    <h2>Kuiz Interaktif</h2>
+    <div class="card">
+      <p>Boleh masukkan Google Form kuiz di sini:</p>
+      <iframe src="" width="100%" height="500"></iframe>
+    </div>
+  </section>
+
+  <section id="rujukan">
+    <h2>Sumber Rujukan</h2>
+    <div class="card">
+      <ul>
+        <li>Buku Teks Akidah Tingkatan 2 KPM</li>
+        <li>Laman rasmi JAKIM</li>
+        <li>Nota guru / ustazah</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Laman Pembelajaran Akidah Tingkatan 2</p>
+  </footer>
+</body>
+</html>
